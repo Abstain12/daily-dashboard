@@ -55,7 +55,7 @@ STOCK_TICKERS = {
     "CHYM": "Chime",
     "DNN": "Denison Mines",
     "HOVR": "New Horizon Aircraft (HOVR)",
-    "SPCX": "SpaceX",        # update/remove if ticker changes or it's still private
+    # SpaceX is still private — no public ticker yet; add back if/when it IPOs
     "NRDY": "Nerdy",
 }
 
